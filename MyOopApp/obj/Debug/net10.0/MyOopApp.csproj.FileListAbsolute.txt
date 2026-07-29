@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\bin\Debug\net10.0\MyOopApp.exe
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\bin\Debug\net10.0\MyOopApp.deps.json
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\bin\Debug\net10.0\MyOopApp.runtimeconfig.json
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\bin\Debug\net10.0\MyOopApp.dll
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\bin\Debug\net10.0\MyOopApp.pdb
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.AssemblyInfo.cs
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.dll
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\refint\MyOopApp.dll
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.pdb
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\MyOopApp.genruntimeconfig.cache
+C:\Users\User\Desktop\C#summer\task-2026-07-28\MyOopApp\obj\Debug\net10.0\ref\MyOopApp.dll

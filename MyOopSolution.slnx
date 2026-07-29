@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyOopApp/MyOopApp.csproj" />
+  <Project Path="MyOopAppH/MyOopAppH.csproj" />
+</Solution>
